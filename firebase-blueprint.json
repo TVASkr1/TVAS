@@ -1,0 +1,125 @@
+{
+  "entities": {
+    "Product": {
+      "title": "Product",
+      "description": "TVASkr shoe products",
+      "type": "object",
+      "properties": {
+        "name": { "type": "string", "description": "Shoe name" },
+        "description": { "type": "string", "description": "Shoe description" },
+        "price": { "type": "number", "description": "Shoe price" },
+        "imageUrl": { "type": "string", "description": "Shoe image URL" },
+        "linkUrl": { "type": "string", "description": "External link URL" },
+        "isLinkEnabled": { "type": "boolean", "description": "Toggle to enable/disable link" },
+        "category": { "type": "string", "description": "Shoe category (e.g., Sneakers, Boots)" },
+        "createdAt": { "type": "string", "format": "date-time", "description": "Creation timestamp" },
+        "updatedAt": { "type": "string", "format": "date-time", "description": "Update timestamp" }
+      },
+      "required": ["name", "description", "price", "imageUrl"]
+    },
+    "Post": {
+      "title": "Post",
+      "description": "Journal or notice posts",
+      "type": "object",
+      "properties": {
+        "title": { "type": "string", "description": "Post title" },
+        "content": { "type": "string", "description": "Post content (Markdown or HTML)" },
+        "imageUrl": { "type": "string", "description": "Post feature image URL" },
+        "category": { "type": "string", "description": "Post category (e.g., Journal, Notice)" },
+        "createdAt": { "type": "string", "format": "date-time", "description": "Creation timestamp" },
+        "updatedAt": { "type": "string", "format": "date-time", "description": "Update timestamp" }
+      },
+      "required": ["title", "content"]
+    },
+    "SiteSettings": {
+      "title": "SiteSettings",
+      "description": "Global website configuration",
+      "type": "object",
+      "properties": {
+        "themeColor": { "type": "string", "description": "Main theme color (hex)" },
+        "accentColor": { "type": "string", "description": "Accent color (hex)" },
+        "mainFont": { "type": "string", "description": "Main font family" },
+        "seoTitle": { "type": "string", "description": "SEO meta title" },
+        "seoDescription": { "type": "string", "description": "SEO meta description" },
+        "instagramUrl": { "type": "string", "description": "Instagram link" },
+        "facebookUrl": { "type": "string", "description": "Facebook link" },
+        "twitterUrl": { "type": "string", "description": "Twitter link" },
+        "contactEmail": { "type": "string", "description": "Contact email" },
+        "contactPhone": { "type": "string", "description": "Contact phone" },
+        "contactAddress": { "type": "string", "description": "Contact address" },
+        "companyName": { "type": "string", "description": "Company name" },
+        "copyright": { "type": "string", "description": "Copyright text" },
+        "heroTitle": { "type": "string", "description": "Hero section title" },
+        "heroSubtitle": { "type": "string", "description": "Hero section subtitle" },
+        "heroCta": { "type": "string", "description": "Hero section CTA button text" },
+        "heroImageUrl": { "type": "string", "description": "Hero background image URL" },
+        "aboutTitle": { "type": "string", "description": "About section title" },
+        "aboutContent": { "type": "string", "description": "About section content" },
+        "aboutImageUrl": { "type": "string", "description": "About section image URL" }
+      }
+    },
+    "Contact": {
+      "title": "Contact",
+      "description": "Customer inquiries",
+      "type": "object",
+      "properties": {
+        "name": { "type": "string", "description": "Customer name" },
+        "company": { "type": "string", "description": "Customer company name" },
+        "email": { "type": "string", "description": "Customer email" },
+        "phone": { "type": "string", "description": "Customer phone number" },
+        "message": { "type": "string", "description": "Inquiry message" },
+        "createdAt": { "type": "string", "format": "date-time", "description": "Submission timestamp" }
+      },
+      "required": ["name", "email", "message", "createdAt"]
+    },
+    "User": {
+      "title": "User",
+      "description": "User profile and roles",
+      "type": "object",
+      "properties": {
+        "email": { "type": "string", "description": "User email" },
+        "role": { "type": "string", "enum": ["admin", "user"], "description": "User role" },
+        "displayName": { "type": "string", "description": "User display name" }
+      },
+      "required": ["email", "role"]
+    },
+    "Feature": {
+      "title": "Feature",
+      "description": "Home page feature highlights",
+      "type": "object",
+      "properties": {
+        "title": { "type": "string", "description": "Feature title" },
+        "description": { "type": "string", "description": "Feature description" },
+        "iconName": { "type": "string", "description": "Lucide icon name" },
+        "order": { "type": "number", "description": "Display order" }
+      },
+      "required": ["title", "description", "iconName", "order"]
+    }
+  },
+  "firestore": {
+    "/products/{productId}": {
+      "schema": "Product",
+      "description": "Collection of shoe products"
+    },
+    "/posts/{postId}": {
+      "schema": "Post",
+      "description": "Collection of journal and notice posts"
+    },
+    "/settings/global": {
+      "schema": "SiteSettings",
+      "description": "Global site settings document"
+    },
+    "/users/{userId}": {
+      "schema": "User",
+      "description": "User profile documents"
+    },
+    "/contacts/{contactId}": {
+      "schema": "Contact",
+      "description": "Customer inquiry documents"
+    },
+    "/features/{featureId}": {
+      "schema": "Feature",
+      "description": "Home page feature highlight documents"
+    }
+  }
+}
