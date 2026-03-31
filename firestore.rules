@@ -118,6 +118,8 @@ service cloud.firestore {
              (!('instagramUrl' in data) || isValidUrl(data.instagramUrl)) &&
              (!('facebookUrl' in data) || isValidUrl(data.facebookUrl)) &&
              (!('twitterUrl' in data) || isValidUrl(data.twitterUrl)) &&
+             (!('naverStoreUrl' in data) || isValidUrl(data.naverStoreUrl)) &&
+             (!('coupangStoreUrl' in data) || isValidUrl(data.coupangStoreUrl)) &&
              (!('contactEmail' in data) || isValidEmail(data.contactEmail)) &&
              (!('heroTitle' in data) || (data.heroTitle is string && data.heroTitle.size() < 500)) &&
              (!('heroSubtitle' in data) || (data.heroSubtitle is string && data.heroSubtitle.size() < 1000)) &&

@@ -44,6 +44,8 @@
         "instagramUrl": { "type": "string", "description": "Instagram link" },
         "facebookUrl": { "type": "string", "description": "Facebook link" },
         "twitterUrl": { "type": "string", "description": "Twitter link" },
+        "naverStoreUrl": { "type": "string", "description": "Naver Smart Store link" },
+        "coupangStoreUrl": { "type": "string", "description": "Coupang Store link" },
         "contactEmail": { "type": "string", "description": "Contact email" },
         "contactPhone": { "type": "string", "description": "Contact phone" },
         "contactAddress": { "type": "string", "description": "Contact address" },

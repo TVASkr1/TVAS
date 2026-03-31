@@ -107,10 +107,33 @@ const Home: React.FC = () => {
           initial={{ opacity: 0 }}
           animate={{ opacity: 1 }}
           transition={{ duration: 2, delay: 1 }}
-          className="absolute bottom-10 left-1/2 -translate-x-1/2 flex flex-col items-center gap-2 text-white/30"
+          className="absolute bottom-6 left-1/2 -translate-x-1/2 flex flex-col items-center gap-4 text-white/30"
         >
           <span className="text-[10px] font-bold tracking-[0.3em] uppercase">Scroll Down</span>
           <div className="w-[1px] h-12 bg-gradient-to-b from-blue-500 to-transparent" />
+          
+          <div className="flex flex-col items-center gap-4 mt-4">
+            {settings.naverStoreUrl && (
+              <a 
+                href={settings.naverStoreUrl} 
+                target="_blank" 
+                rel="noopener noreferrer"
+                className="text-sm md:text-base font-bold tracking-widest uppercase text-white hover:bg-[#03C75A] border-2 border-[#03C75A] px-6 py-2 rounded-full transition-all flex items-center gap-2 whitespace-nowrap backdrop-blur-sm"
+              >
+                네이버 스마트스토어 바로가기 <span className="text-xs">▶</span>
+              </a>
+            )}
+            {settings.coupangStoreUrl && (
+              <a 
+                href={settings.coupangStoreUrl} 
+                target="_blank" 
+                rel="noopener noreferrer"
+                className="text-sm md:text-base font-bold tracking-widest uppercase text-white hover:bg-[#E52528] border-2 border-[#E52528] px-6 py-2 rounded-full transition-all flex items-center gap-2 whitespace-nowrap backdrop-blur-sm"
+              >
+                쿠팡 바로가기 <span className="text-xs">▶</span>
+              </a>
+            )}
+          </div>
         </motion.div>
       </section>
 

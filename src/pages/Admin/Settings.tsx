@@ -406,6 +406,30 @@ const AdminSettings: React.FC = () => {
                   placeholder="https://twitter.com/tvaskr"
                 />
               </div>
+              <div className="space-y-2">
+                <label className="text-[10px] font-bold tracking-widest text-white/40 uppercase flex items-center gap-2">
+                  <Share2 size={12} /> Naver Smart Store URL
+                </label>
+                <input 
+                  type="url" 
+                  value={formData.naverStoreUrl}
+                  onChange={(e) => setFormData({...formData, naverStoreUrl: e.target.value})}
+                  className="w-full bg-white/5 border border-white/10 rounded-xl py-3 px-4 text-sm focus:outline-none focus:border-blue-500 transition-colors"
+                  placeholder="https://smartstore.naver.com/..."
+                />
+              </div>
+              <div className="space-y-2">
+                <label className="text-[10px] font-bold tracking-widest text-white/40 uppercase flex items-center gap-2">
+                  <Share2 size={12} /> Coupang Store URL
+                </label>
+                <input 
+                  type="url" 
+                  value={formData.coupangStoreUrl}
+                  onChange={(e) => setFormData({...formData, coupangStoreUrl: e.target.value})}
+                  className="w-full bg-white/5 border border-white/10 rounded-xl py-3 px-4 text-sm focus:outline-none focus:border-blue-500 transition-colors"
+                  placeholder="https://shop.coupang.com/..."
+                />
+              </div>
             </div>
           </section>
         </form>

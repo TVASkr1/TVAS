@@ -11,6 +11,8 @@ interface SiteSettings {
   instagramUrl: string;
   facebookUrl: string;
   twitterUrl: string;
+  naverStoreUrl: string;
+  coupangStoreUrl: string;
   // Home Page
   heroTitle: string;
   heroSubtitle: string;
@@ -36,6 +38,8 @@ const defaultSettings: SiteSettings = {
   instagramUrl: 'https://instagram.com',
   facebookUrl: 'https://facebook.com',
   twitterUrl: 'https://twitter.com',
+  naverStoreUrl: 'https://smartstore.naver.com/tvas_shoes',
+  coupangStoreUrl: 'https://shop.coupang.com/steponup/420587?platform=p&source=brandstore_sdp_atf&pid=8946097237&viid=93146523630&ocid=22203079&checkBatchDelivery=true&brandId=0',
   heroTitle: 'TVASkr: THE FUTURE OF FOOTWEAR',
   heroSubtitle: '혁신적인 기술과 예술적 감각이 결합된 프리미엄 슈즈 컬렉션을 만나보세요.',
   heroCta: 'SHOP COLLECTION',
